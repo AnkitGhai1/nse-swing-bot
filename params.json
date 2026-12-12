@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-05",
+  "generated": "2026-12-13",
   "adopted_tuned": false,
   "edge_ok": true,
-  "reason": "Kept default rules \u2014 tuned rules did NOT pass: profitable after costs, profit factor > 1, edge/day beats defaults by 10%+, capital simulation agrees.",
+  "reason": "Kept default rules \u2014 tuned rules did NOT pass: edge/day beats defaults by 10%+.",
   "params": {
     "min_score": 60,
     "rsi_low": 45,
@@ -17,6 +17,6 @@
     "rs_filter": 1,
     "rs_lookback": 63
   },
-  "oos_win_rate_pct": 46.4,
-  "oos_avg_ret_pct": 0.491
+  "oos_win_rate_pct": 42.8,
+  "oos_avg_ret_pct": 0.414
 }
